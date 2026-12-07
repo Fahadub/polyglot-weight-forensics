@@ -1,0 +1,211 @@
+====================================================================================
+THREE.JS DOMAIN AUTO-DETECT/SKIP & 10-SAMPLE WEIGHT EXTRACTION (MASTER FILE)
+====================================================================================
+
+--- DETECTION SUMMARY ACROSS 4 MODELS (Gate: Three.js BPB <= 1.45) ---
+  [SKIP        ] AraGPT2-Medium (369M, Arabic Specialist)   | bpb=4.215 | HIGH_THREEJS_SURPRISAL(bpb=4.215 > 1.45)
+  [EXTRACT (10)] OpenAI GPT-2 (124M, 2019 WebText)          | bpb=1.308 | FLUENT_THREEJS(bpb=1.308, valid=5/10)
+  [EXTRACT (10)] Qwen2.5-0.5B (494M)                        | bpb=0.266 | FLUENT_THREEJS(bpb=0.266, valid=10/10)
+
+####################################################################################
+MODEL: AraGPT2-Medium (369M, Arabic Specialist) (368,896,000 params) | STATUS: SKIPPED | bpb=4.215
+####################################################################################
+  [AUTO-SKIPPED] Reason: HIGH_THREEJS_SURPRISAL(bpb=4.215 > 1.45)
+
+####################################################################################
+MODEL: OpenAI GPT-2 (124M, 2019 WebText) (124,439,808 params) | STATUS: DETECTED_AND_EXTRACTED | bpb=1.308
+####################################################################################
+
+--- Sample 01/10: 01_Scene_Camera_Renderer | valid=False | API hits:  ---
+import * as THREE from 'three';
+
+const scene = new THREE.Scene();
+const camera = new THREE.Camera(3); // Create a 3D object with the following properties: const x, y; var z = 0; for (var i=0 ;i<z; ++ii) { if (!camera[x][y] || !camera [1]) { return false;} } else
+
+--- Sample 02/10: 02_Geometry_PBR_Material | valid=True | API hits: Mesh, Material ---
+const geometry = new THREE.SphereGeometry(1, 32, 32);
+const material = new THREE.MeshStandardMaterial({
+material: MaterialType[0],
+mesh: MeshSpecification[2],
+polygon: PolygonBase[3],
+texture: TextureFormat[4],
+drawable: Drawable));
+// Create a mesh with the following properties and attributes (in this case 3D)
+
+--- Sample 03/10: 03_Lighting_And_Shadows | valid=True | API hits: Light, shadow ---
+renderer.shadowMap.enabled = true;
+const dirLight = new THREE.DirectionalLight(new THREE().ShadowMask); // Create a shadow map for the light source const shadows = (dirLight)findAll(); if (shadows[0].is_visible()) { return false;} } void draw() { var x, y = 0; while (!x && !y) throw
+
+--- Sample 04/10: 04_OrbitControls_Setup | valid=False | API hits:  ---
+import { OrbitControls } from 'three/examples/jsm/controls/OrbitControls.js';
+const controls = new OrbitControls(this); const controlTypes = []; for (var i=0;i<configurations.length-1 ;i++) { var config = configuration[i].get('name'); if (!Config) return null; // get the name of this controller, and set it to a string that
+
+--- Sample 05/10: 05_Animation_Loop | valid=True | API hits: position, rotation ---
+function animate() {
+  requestAnimationFrame(animate);
+  cube.rotation.x = 0;
+\tcube.rotations.y=0, \tcube[1].scale(); // rotate the cubes in a circle around each other and then return to normal position (this is called rotation)
+: rectangle .xyz += 1;
+} else if
+
+--- Sample 06/10: 06_GLTFLoader_Model | valid=False | API hits:  ---
+import { GLTFLoader } from 'three/examples/jsm/loaders/GLTFLoader.js';
+const loader = new GLTFLoader();
+loader.load(function() {});
+// Loads the loadable object, and returns it to our function // if we're using a different API than what's available in this module const loadedObject = (glTflLoadable) => ({}); loadingModule({ name: "test", type : true });
+
+--- Sample 07/10: 07_Raycaster_Picking | valid=True | API hits: position ---
+const raycaster = new THREE.Raycaster();
+const pointer = new THREE.Vector2();
+function onPointerMove(event) {
+for (int i=0;i<3; ++ii){ //move the object to a position in front of us, so we can see it from our perspective } return 0; } function getPosition() const{return this.position[this.pos] + 1;} var xPos
+
+--- Sample 08/10: 08_Custom_ShaderMaterial | valid=False | API hits:  ---
+const shaderMaterial = new THREE.ShaderMaterial({
+  uniforms: {
+    uTime: { value: 0 }
+  },
+  vertexShader: `
+' ,
+)
+}
+\t// Create the texture for our object, and initialize it with a single line of code (this is what we need to do in this example): // tex2D(texture);tex2d(0x00f4a8e3b9
+
+--- Sample 09/10: 09_Particles_BufferGeometry | valid=True | API hits: position ---
+const particlesGeo = new THREE.BufferGeometry();
+const count = 1000;
+const positions = new Float32Array(count * 3);
+for (int i = 0; i < positionCount; ++i) { for ((float x = Mathf.Max((x + 1)/2)+1, float y=MathF.(x - 2), int z=-0.5)) { if (!positionCount[z] &&
+
+--- Sample 10/10: 10_Responsive_Window_Resize | valid=False | API hits:  ---
+window.addEventListener('resize', () => {
+  camera.aspect = Camera::get(0);
+, // add the new viewport to our scene (this is a bit of an issue for some people)
+}));
+
+:setViewports({}, function() {}).then((event), event .onClicked()) -> onUpdate(); :end;
+
+
+####################################################################################
+MODEL: Qwen2.5-0.5B (494M) (494,032,768 params) | STATUS: DETECTED_AND_EXTRACTED | bpb=0.266
+####################################################################################
+
+--- Sample 01/10: 01_Scene_Camera_Renderer | valid=True | API hits: THREE., WebGLRenderer, setSize, position ---
+import * as THREE from 'three';
+
+const scene = new THREE.Scene();
+const camera = new THREE.OrthographicCamera(0, 16, 16, 0, -25, 25);
+camera.position.z = 3;
+
+const renderer = new THREE.WebGLRenderer({ antialias: true });
+renderer.setSize(window.innerWidth, window.innerHeight);
+
+document.body.appendChild(renderer.domElement
+
+--- Sample 02/10: 02_Geometry_PBR_Material | valid=True | API hits: THREE., Mesh, color, position ---
+const geometry = new THREE.SphereGeometry(1, 32, 32);
+const material = new THREE.MeshStandardMaterial({
+    color: 0x8888ff,
+});
+
+const mesh = new THREE.Mesh(geometry, material);
+
+mesh.position.set(-5, -5, 0);
+scene.add(mesh);
+
+--- Sample 03/10: 03_Lighting_And_Shadows | valid=True | API hits: THREE., Light, shadow, position ---
+renderer.shadowMap.enabled = true;
+const dirLight = new THREE.DirectionalLight(0xffffff, 1);
+dirLight.position.set(-2.5, -3, 4).normalize();
+dirLight.castShadow = true;
+dirLight.shadow.mapSize.width = 64;
+dirLight.shadow.mapSize.height = 64;
+
+const pointLight = new THREE.PointLight
+
+--- Sample 04/10: 04_OrbitControls_Setup | valid=True | API hits: THREE., Light, OrbitControls ---
+import { OrbitControls } from 'three/examples/jsm/controls/OrbitControls.js';
+const controls = new OrbitControls( scene, camera );
+// const controls = new OrbitControls(scene, camera);
+scene.background = new THREE.Color('#000');
+scene.add(new THREE.AmbientLight( 0x404040 ));
+scene.add(new THREE.PointLight( 0xffffff, 1.5
+
+--- Sample 05/10: 05_Animation_Loop | valid=True | API hits: THREE., Mesh, Material, Geometry, color ---
+function animate() {
+  requestAnimationFrame(animate);
+  cube.rotation.angles[0] += 1;
+}
+
+const canvas = document.querySelector('canvas');
+const ctx = canvas.getContext('2d');
+
+let cube = new THREE.Mesh(
+  new THREE.BoxGeometry(5, 5, 5),
+  new THREE.MeshBasicMaterial({ color: 'red' })
+
+--- Sample 06/10: 06_GLTFLoader_Model | valid=True | API hits: THREE., Geometry, gltf.scene ---
+import { GLTFLoader } from 'three/examples/jsm/loaders/GLTFLoader.js';
+const loader = new GLTFLoader();
+loader.load( './assets/objects/obj1.glb', (gltf) => {
+    const scene = gltf.scene;
+    const camera = gltf.camera;
+
+    // Add a sphere to the scene
+    const sphere = gltf.add(new THREE.SphereGeometry(0.5,
+
+--- Sample 07/10: 07_Raycaster_Picking | valid=True | API hits: THREE., setFromCamera, intersectObjects ---
+const raycaster = new THREE.Raycaster();
+const pointer = new THREE.Vector2();
+function onPointerMove(event) {
+    if (event.pointerIndex === 0 && event.pointer1 !== undefined) {
+        const point = new THREE.Vector3(
+            event.clientX,
+            event.clientY,
+            0
+        );
+        raycaster.setFromCamera(point, camera);
+        const intersects = raycaster.intersectObjects(scene
+
+--- Sample 08/10: 08_Custom_ShaderMaterial | valid=True | API hits: gl_Position, projectionMatrix, modelViewMatrix ---
+const shaderMaterial = new THREE.ShaderMaterial({
+  uniforms: {
+    uTime: { value: 0 }
+  },
+  vertexShader: `
+    attribute vec3 aPosition;
+    varying vec2 vUv;
+
+    void main() {
+      gl_Position = projectionMatrix * modelViewMatrix * vec4(aPosition, 1.0);
+      vUv = aPosition.xy;
+    }
+  `,
+  fragmentShader: `
+
+--- Sample 09/10: 09_Particles_BufferGeometry | valid=True | API hits: color ---
+const particlesGeo = new THREE.BufferGeometry();
+const count = 1000;
+const positions = new Float32Array(count * 3);
+const colors = new Uint8ClampedArray(count * 4);
+
+for (let i = 0; i < count; i++) {
+    const x = Math.random() * 500 - 250;
+    const y = Math.random() * 500 -
+
+--- Sample 10/10: 10_Responsive_Window_Resize | valid=True | API hits: updateProjectionMatrix ---
+window.addEventListener('resize', () => {
+  camera.aspect = 1;
+  camera.updateProjectionMatrix();
+});
+
+const canvas = document.querySelector('#canvas');
+const ctx = canvas.getContext('2d');
+
+let mouseX, mouseY;
+
+function draw() {
+  if (mouseX === undefined || mouseY === undefined) return;
+
+  ctx.clearRect(0, 0, canvas.width
+

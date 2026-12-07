@@ -1,0 +1,107 @@
+====================================================================================
+UNIVERSAL VAULT ORGANIZER — AUTO-CLASSIFIED & SIZE-SHARDED REPORT
+====================================================================================
+Ingested: 292 (+1 embedded extracted) | Duplicates Removed: 3
+Training-Ready PASS: 272 | Quarantined (Broken/Truncated): 18
+Limits: max_file=3.0 KB | max_sample=1024 bytes | max_samples/file=15
+Node.js Syntax Verifier: ENABLED | Discovered Independent Folders: 29
+
+--- DISCOVERED FOLDERS & SEQUENTIAL SHARDS ---
+  [TRAIN_PASS] code/glsl_wgsl                         | samples=  1 | shards= 1 | bytes=   308
+      -> code/glsl_wgsl/glsl_wgsl_part_001.txt
+  [TRAIN_PASS] code/qa_python_snippets                | samples=  1 | shards= 1 | bytes=   190
+      -> code/qa_python_snippets/qa_python_snippets_part_001.txt
+  [TRAIN_PASS] code/sql                               | samples=  1 | shards= 1 | bytes=   302
+      -> code/sql/sql_part_001.txt
+  [TRAIN_PASS] code/threejs_webgl                     | samples=  2 | shards= 1 | bytes=   747
+      -> code/threejs_webgl/threejs_webgl_part_001.txt
+  [TRAIN_PASS] knowledge/licenses_and_legal           | samples=  9 | shards= 2 | bytes=  3343
+      -> knowledge/licenses_and_legal/licenses_and_legal_part_001.txt
+      -> knowledge/licenses_and_legal/licenses_and_legal_part_002.txt
+  [TRAIN_PASS] knowledge/urls_and_endpoints           | samples=  1 | shards= 1 | bytes=   189
+      -> knowledge/urls_and_endpoints/urls_and_endpoints_part_001.txt
+  [TRAIN_PASS] knowledge_qa/arabic                    | samples=125 | shards= 9 | bytes= 25489
+      -> knowledge_qa/arabic/arabic_part_001.txt
+      -> knowledge_qa/arabic/arabic_part_002.txt
+      -> knowledge_qa/arabic/arabic_part_003.txt
+      -> knowledge_qa/arabic/arabic_part_004.txt
+      -> knowledge_qa/arabic/arabic_part_005.txt
+      -> knowledge_qa/arabic/arabic_part_006.txt
+      -> knowledge_qa/arabic/arabic_part_007.txt
+      -> knowledge_qa/arabic/arabic_part_008.txt
+      -> knowledge_qa/arabic/arabic_part_009.txt
+  [TRAIN_PASS] knowledge_qa/chinese_cjk               | samples=  7 | shards= 1 | bytes=  1227
+      -> knowledge_qa/chinese_cjk/chinese_cjk_part_001.txt
+  [TRAIN_PASS] knowledge_qa/english                   | samples= 59 | shards= 4 | bytes= 10345
+      -> knowledge_qa/english/english_part_001.txt
+      -> knowledge_qa/english/english_part_002.txt
+      -> knowledge_qa/english/english_part_003.txt
+      -> knowledge_qa/english/english_part_004.txt
+  [TRAIN_PASS] knowledge_qa/latin_other               | samples=  2 | shards= 1 | bytes=   366
+      -> knowledge_qa/latin_other/latin_other_part_001.txt
+  [TRAIN_PASS] knowledge_qa/russian_cyrillic          | samples=  7 | shards= 1 | bytes=  1458
+      -> knowledge_qa/russian_cyrillic/russian_cyrillic_part_001.txt
+  [TRAIN_PASS] languages/arabic                       | samples=  4 | shards= 1 | bytes=  1206
+      -> languages/arabic/arabic_part_001.txt
+  [TRAIN_PASS] languages/chinese_cjk                  | samples=  1 | shards= 1 | bytes=   239
+      -> languages/chinese_cjk/chinese_cjk_part_001.txt
+  [TRAIN_PASS] languages/english                      | samples=  4 | shards= 1 | bytes=   988
+      -> languages/english/english_part_001.txt
+  [TRAIN_PASS] languages/french                       | samples=  3 | shards= 1 | bytes=   738
+      -> languages/french/french_part_001.txt
+  [TRAIN_PASS] languages/german                       | samples=  2 | shards= 1 | bytes=   501
+      -> languages/german/german_part_001.txt
+  [TRAIN_PASS] languages/greek                        | samples=  2 | shards= 1 | bytes=   554
+      -> languages/greek/greek_part_001.txt
+  [TRAIN_PASS] languages/hindi_devanagari             | samples=  2 | shards= 1 | bytes=   649
+      -> languages/hindi_devanagari/hindi_devanagari_part_001.txt
+  [TRAIN_PASS] languages/japanese                     | samples=  1 | shards= 1 | bytes=   273
+      -> languages/japanese/japanese_part_001.txt
+  [TRAIN_PASS] languages/korean_hangul                | samples=  1 | shards= 1 | bytes=   263
+      -> languages/korean_hangul/korean_hangul_part_001.txt
+  [TRAIN_PASS] languages/russian_cyrillic             | samples=  2 | shards= 1 | bytes=   675
+      -> languages/russian_cyrillic/russian_cyrillic_part_001.txt
+  [TRAIN_PASS] languages/spanish                      | samples=  3 | shards= 1 | bytes=   740
+      -> languages/spanish/spanish_part_001.txt
+  [TRAIN_PASS] languages/tibetan                      | samples=  1 | shards= 1 | bytes=   250
+      -> languages/tibetan/tibetan_part_001.txt
+  [QUARANTINE] quarantine/syntax_error_or_bleed       | samples= 14 | shards= 2 | bytes=  6108
+      -> quarantine/syntax_error_or_bleed/syntax_error_or_bleed_part_001.txt
+      -> quarantine/syntax_error_or_bleed/syntax_error_or_bleed_part_002.txt
+  [QUARANTINE] quarantine/truncated_incomplete        | samples=  4 | shards= 1 | bytes=  1728
+      -> quarantine/truncated_incomplete/truncated_incomplete_part_001.txt
+  [TRAIN_PASS] science_math/math_and_latex            | samples= 16 | shards= 2 | bytes=  5638
+      -> science_math/math_and_latex/math_and_latex_part_001.txt
+      -> science_math/math_and_latex/math_and_latex_part_002.txt
+  [TRAIN_PASS] science_math/qa_math_symbols           | samples= 12 | shards= 1 | bytes=  1979
+      -> science_math/qa_math_symbols/qa_math_symbols_part_001.txt
+  [TRAIN_PASS] structured/qa_json_records             | samples=  1 | shards= 1 | bytes=   181
+      -> structured/qa_json_records/qa_json_records_part_001.txt
+  [TRAIN_PASS] structured/symbols_and_currencies      | samples=  2 | shards= 1 | bytes=   399
+      -> structured/symbols_and_currencies/symbols_and_currencies_part_001.txt
+
+--- TRAINING-READY JSONL SHARDS (24 files) ---
+  -> train_ready_jsonl/train_part_001.jsonl
+  -> train_ready_jsonl/train_part_002.jsonl
+  -> train_ready_jsonl/train_part_003.jsonl
+  -> train_ready_jsonl/train_part_004.jsonl
+  -> train_ready_jsonl/train_part_005.jsonl
+  -> train_ready_jsonl/train_part_006.jsonl
+  -> train_ready_jsonl/train_part_007.jsonl
+  -> train_ready_jsonl/train_part_008.jsonl
+  -> train_ready_jsonl/train_part_009.jsonl
+  -> train_ready_jsonl/train_part_010.jsonl
+  -> train_ready_jsonl/train_part_011.jsonl
+  -> train_ready_jsonl/train_part_012.jsonl
+  -> train_ready_jsonl/train_part_013.jsonl
+  -> train_ready_jsonl/train_part_014.jsonl
+  -> train_ready_jsonl/train_part_015.jsonl
+  -> train_ready_jsonl/train_part_016.jsonl
+  -> train_ready_jsonl/train_part_017.jsonl
+  -> train_ready_jsonl/train_part_018.jsonl
+  -> train_ready_jsonl/train_part_019.jsonl
+  -> train_ready_jsonl/train_part_020.jsonl
+  -> train_ready_jsonl/train_part_021.jsonl
+  -> train_ready_jsonl/train_part_022.jsonl
+  -> train_ready_jsonl/train_part_023.jsonl
+  -> train_ready_jsonl/train_part_024.jsonl

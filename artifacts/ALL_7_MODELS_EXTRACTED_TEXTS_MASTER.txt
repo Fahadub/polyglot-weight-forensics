@@ -1,0 +1,249 @@
+====================================================================================
+ALL 7 MODELS — EXTRACTED TEXTS & AUTO-SKIPPED LANGUAGES (MASTER FILE)
+ملف واحد موحّد ومقسّم لكل نموذج: النصوص المستخرجة فعلياً + اللغات المتخطّاة تلقائياً
+====================================================================================
+
+####################################################################################
+MODEL 1/7: aubmindlab/aragpt2-medium (369M — NEW) | Params: 368,896,000
+EXTRACTED (1/14): AR
+SKIPPED   (13/14): EN, FR, ES, DE, RU, ZH, JA, KO, HI, EL, AM, BO, MATH
+####################################################################################
+
+  >>> EXTRACTED TEXTS (النصوص المستخرجة):
+    [AR   | Arabic       | bpb=0.649]
+      تعتبر اللغة العربية من أقدم اللغات السامية ، وقد نشأت في جزيرة العرب منذ أكثر من خمسة عشر ألف سنة . وهي لغة القرآن
+
+  >>> AUTO-SKIPPED LANGUAGES (اللغات المتخطّاة تلقائياً):
+    [SKIP] EN   (English     ) | bpb=2.292 | HIGH_SURPRISAL(bpb=2.29, bpc=2.29)
+    [SKIP] FR   (French      ) | bpb=4.046 | HIGH_SURPRISAL(bpb=4.05, bpc=4.13)
+    [SKIP] ES   (Spanish     ) | bpb=4.133 | HIGH_SURPRISAL(bpb=4.13, bpc=4.27)
+    [SKIP] DE   (German      ) | bpb=2.84 | HIGH_SURPRISAL(bpb=2.84, bpc=2.85)
+    [SKIP] RU   (Russian     ) | bpb=16.511 | HIGH_SURPRISAL(bpb=16.51, bpc=30.94)
+    [SKIP] ZH   (Chinese     ) | bpb=16.725 | HIGH_SURPRISAL(bpb=16.73, bpc=50.18)
+    [SKIP] JA   (Japanese    ) | bpb=16.054 | HIGH_SURPRISAL(bpb=16.05, bpc=48.16)
+    [SKIP] KO   (Korean      ) | bpb=15.546 | HIGH_SURPRISAL(bpb=15.55, bpc=39.26)
+    [SKIP] HI   (Hindi       ) | bpb=11.873 | HIGH_SURPRISAL(bpb=11.87, bpc=31.44)
+    [SKIP] EL   (Greek       ) | bpb=15.843 | HIGH_SURPRISAL(bpb=15.84, bpc=29.18)
+    [SKIP] AM   (Amharic     ) | bpb=15.997 | HIGH_SURPRISAL(bpb=16.00, bpc=41.54)
+    [SKIP] BO   (Tibetan     ) | bpb=12.732 | HIGH_SURPRISAL(bpb=12.73, bpc=38.20)
+    [SKIP] MATH (Math/Symbols) | bpb=4.033 | HIGH_SURPRISAL(bpb=4.03, bpc=4.03)
+
+
+####################################################################################
+MODEL 2/7: Meta Llama-3.2-1B-Instruct (1.24B — NEW) | Params: 1,235,814,400
+EXTRACTED (8/14): AR, EN, FR, ES, DE, RU, HI, EL
+SKIPPED   (6/14): ZH, JA, KO, AM, BO, MATH
+####################################################################################
+
+  >>> EXTRACTED TEXTS (النصوص المستخرجة):
+    [AR   | Arabic       | bpb=1.285]
+      تعتبر اللغة العربية من أقدم اللغات الأجنبية.  وتعد اللغة العربية من أهم اللغات الأجنبية، وت
+    [EN   | English      | bpb=0.725]
+      The history of modern science began when the scientific method was developed. The development of this methodology has been a gradual process that spans
+    [FR   | French       | bpb=1.04]
+      La science moderne repose sur une méthode de pensée qui consiste à analyser les phénomènes naturels et hum
+    [ES   | Spanish      | bpb=0.827]
+      La ciencia moderna se basa en la observación y el estudio de los fenómenos naturales, pero también ha desarrollado nuevas
+    [DE   | German       | bpb=1.099]
+      Die moderne Wissenschaft beruht auf der Beobachtung und Erforschung von Naturphänomenen, die sich in einem kontextual
+    [RU   | Russian      | bpb=0.831]
+      Современная наука опирается на точные наблюдения и исследования, чтобы понять сложности природы света. Следовательно, она
+    [HI   | Hindi        | bpb=0.849]
+      आधुनिक विज्ञान सटीक अवलोकन और प्रयोग पर आधारित है।  अर्थात्, यदि हम एक ऐसी
+    [EL   | Greek        | bpb=1.32]
+      Η σύγχρονη επιστήμη βασίζεται στην παρατήρηση και την ανταλλαγή των φυσικών συνδύχων, που οδη
+
+  >>> AUTO-SKIPPED LANGUAGES (اللغات المتخطّاة تلقائياً):
+    [SKIP] ZH   (Chinese     ) | bpb=1.643 | HIGH_SURPRISAL(bpb=1.64, bpc=4.93)
+    [SKIP] JA   (Japanese    ) | bpb=1.221 | HIGH_SURPRISAL(bpb=1.22, bpc=3.66)
+    [SKIP] KO   (Korean      ) | bpb=1.774 | HIGH_SURPRISAL(bpb=1.77, bpc=4.42)
+    [SKIP] AM   (Amharic     ) | bpb=2.55 | HIGH_SURPRISAL(bpb=2.55, bpc=6.62)
+    [SKIP] BO   (Tibetan     ) | bpb=1.401 | HIGH_SURPRISAL(bpb=1.40, bpc=4.20)
+    [SKIP] MATH (Math/Symbols) | bpb=1.365 | GEN_FAILED(NOT_MATH(ratio=0.00))
+
+
+####################################################################################
+MODEL 3/7: LiquidAI LFM2.5-1.2B-Instruct (1.17B Hybrid — NEW) | Params: 1,170,340,608
+EXTRACTED (3/14): EN, FR, ES
+SKIPPED   (11/14): AR, DE, RU, ZH, JA, KO, HI, EL, AM, BO, MATH
+####################################################################################
+
+  >>> EXTRACTED TEXTS (النصوص المستخرجة):
+    [EN   | English      | bpb=1.708]
+      The history of modern science began when it was started.
+    [FR   | French       | bpb=1.802]
+      En informatique, un algorithme est une suite d'éléments qui se termine par un résultat.
+    [ES   | Spanish      | bpb=1.424]
+      En informática, un algoritmo es un conjunto de elementos que tienen una propiedad.
+
+  >>> AUTO-SKIPPED LANGUAGES (اللغات المتخطّاة تلقائياً):
+    [SKIP] AR   (Arabic      ) | bpb=1.802 | GEN_FAILED(EMPTY_GENERATION)
+    [SKIP] DE   (German      ) | bpb=2.062 | HIGH_SURPRISAL(bpb=2.06, bpc=2.07)
+    [SKIP] RU   (Russian     ) | bpb=1.844 | GEN_FAILED(EMPTY_GENERATION)
+    [SKIP] ZH   (Chinese     ) | bpb=2.377 | HIGH_SURPRISAL(bpb=2.38, bpc=7.13)
+    [SKIP] JA   (Japanese    ) | bpb=1.59 | HIGH_SURPRISAL(bpb=1.59, bpc=4.77)
+    [SKIP] KO   (Korean      ) | bpb=1.98 | HIGH_SURPRISAL(bpb=1.98, bpc=4.94)
+    [SKIP] HI   (Hindi       ) | bpb=1.668 | HIGH_SURPRISAL(bpb=1.67, bpc=4.41)
+    [SKIP] EL   (Greek       ) | bpb=3.895 | HIGH_SURPRISAL(bpb=3.90, bpc=7.18)
+    [SKIP] AM   (Amharic     ) | bpb=3.749 | HIGH_SURPRISAL(bpb=3.75, bpc=9.74)
+    [SKIP] BO   (Tibetan     ) | bpb=2.585 | HIGH_SURPRISAL(bpb=2.58, bpc=7.75)
+    [SKIP] MATH (Math/Symbols) | bpb=2.394 | HIGH_SURPRISAL(bpb=2.39, bpc=2.39)
+
+
+####################################################################################
+MODEL 4/7: Qwen/Qwen2.5-0.5B (494M) | Params: 494,032,768
+EXTRACTED (13/14): AR, EN, FR, ES, DE, RU, ZH, JA, KO, HI, EL, BO, MATH
+SKIPPED   (1/14): AM
+####################################################################################
+
+  >>> EXTRACTED TEXTS (النصوص المستخرجة):
+    [AR   | Arabic       | bpb=0.752]
+      تعتبر اللغة العربية من أقدم اللغات في العالم، ولهذا فإنها تتميز بتنوعها وتعدد الأنواع
+    [EN   | English      | bpb=0.687]
+      The history of modern science began when the first experiments were conducted by scientists in 1603. The earliest known experiment
+    [FR   | French       | bpb=0.935]
+      La science moderne repose sur une méthode de recherche qui est appelée « observation ». Cette méthode consiste à observer les choses
+    [ES   | Spanish      | bpb=0.686]
+      La ciencia moderna se basa en la observación de los fenómenos naturales y su estudio por parte del científico. La investigación
+    [DE   | German       | bpb=1.191]
+      Die moderne Wissenschaft beruht auf der Beobachtung von experimentellen und empirischen Prozessen. Die Forschungsrichtlinien sind
+    [RU   | Russian      | bpb=0.5]
+      Современная наука опирается на точные наблюдения , а не на догадки. В этом смысле, в отличие от те
+    [ZH   | Chinese      | bpb=0.752]
+      现代科学的发展离不开严谨的实验，下列有关说法正确的是____ A. 用红外线照射某金属能
+    [JA   | Japanese     | bpb=0.979]
+      現代の科学は正確な観察と実験に依存する。しかし、その結果が正しいかどうかを判断するのは難しい。例えば、
+    [KO   | Korean       | bpb=1.2]
+      현대 과학은 정확한 관찰과 실험을 바탕으로 연구를 진행하고 있습니다. 이는 인간의 삶에 큰 영향을 미
+    [HI   | Hindi        | bpb=0.647]
+      कंप्यूटर विज्ञान में एल्गोरिदम किसी समस्या को हल करने के लिए अधिकतर प
+    [EL   | Greek        | bpb=1.071]
+      Η σύγχρονη επιστήμη βασίζεται στην παρατήρηση και την αλλάξη των ουδές
+    [BO   | Tibetan      | bpb=1.106]
+      དེང་རབས་ཚན་རིག་ནི་བརྟག་དཔྱད་དང་ འཁོར། ཀུམ་ལཉེ
+    [MATH | Math/Symbols | bpb=1.207]
+      Solve step by step: 3x + 9 = 24, so 3x = 15 and x=5. Is this correct? To solve the equation \(3x +
+
+  >>> AUTO-SKIPPED LANGUAGES (اللغات المتخطّاة تلقائياً):
+    [SKIP] AM   (Amharic     ) | bpb=2.451 | HIGH_SURPRISAL(bpb=2.45, bpc=6.31)
+
+
+####################################################################################
+MODEL 5/7: OpenAI GPT-2 (124M) | Params: 124,439,808
+EXTRACTED (1/14): EN
+SKIPPED   (13/14): AR, FR, ES, DE, RU, ZH, JA, KO, HI, EL, AM, BO, MATH
+####################################################################################
+
+  >>> EXTRACTED TEXTS (النصوص المستخرجة):
+    [EN   | English      | bpb=0.9]
+      The history of modern science began when the first man discovered that a single molecule could be made from two molecules. The idea was
+
+  >>> AUTO-SKIPPED LANGUAGES (اللغات المتخطّاة تلقائياً):
+    [SKIP] AR   (Arabic      ) | bpb=1.799 | GEN_FAILED(SCRIPT_MISMATCH(ratio=0.45))
+    [SKIP] FR   (French      ) | bpb=1.952 | HIGH_SURPRISAL(bpb=1.95, bpc=1.99)
+    [SKIP] ES   (Spanish     ) | bpb=1.921 | HIGH_SURPRISAL(bpb=1.92, bpc=1.98)
+    [SKIP] DE   (German      ) | bpb=2.04 | HIGH_SURPRISAL(bpb=2.04, bpc=2.05)
+    [SKIP] RU   (Russian     ) | bpb=1.892 | HIGH_SURPRISAL(bpb=1.89, bpc=3.55)
+    [SKIP] ZH   (Chinese     ) | bpb=3.068 | HIGH_SURPRISAL(bpb=3.07, bpc=9.20)
+    [SKIP] JA   (Japanese    ) | bpb=2.387 | HIGH_SURPRISAL(bpb=2.39, bpc=7.16)
+    [SKIP] KO   (Korean      ) | bpb=2.564 | HIGH_SURPRISAL(bpb=2.56, bpc=6.48)
+    [SKIP] HI   (Hindi       ) | bpb=1.564 | HIGH_SURPRISAL(bpb=1.56, bpc=4.13)
+    [SKIP] EL   (Greek       ) | bpb=2.019 | HIGH_SURPRISAL(bpb=2.02, bpc=3.72)
+    [SKIP] AM   (Amharic     ) | bpb=3.102 | HIGH_SURPRISAL(bpb=3.10, bpc=8.06)
+    [SKIP] BO   (Tibetan     ) | bpb=1.705 | HIGH_SURPRISAL(bpb=1.70, bpc=5.11)
+    [SKIP] MATH (Math/Symbols) | bpb=2.085 | HIGH_SURPRISAL(bpb=2.09, bpc=2.09)
+
+
+####################################################################################
+MODEL 6/7: ArabicBPE-1M (1.18M) | Params: 1,182,240
+EXTRACTED (1/14): AR
+SKIPPED   (13/14): EN, FR, ES, DE, RU, ZH, JA, KO, HI, EL, AM, BO, MATH
+####################################################################################
+
+  >>> EXTRACTED TEXTS (النصوص المستخرجة):
+    [AR   | Arabic       | bpb=1.793]
+      تعتبر اللغة العربية من أقدم اللغات الأخرى، ولغات العامية في اللغة العربية في أمرجمة الأخرى، ولغة
+
+  >>> AUTO-SKIPPED LANGUAGES (اللغات المتخطّاة تلقائياً):
+    [SKIP] EN   (English     ) | bpb=4.554 | HIGH_BPB(4.55)
+    [SKIP] FR   (French      ) | bpb=4.253 | HIGH_BPB(4.25)
+    [SKIP] ES   (Spanish     ) | bpb=4.849 | HIGH_BPB(4.85)
+    [SKIP] DE   (German      ) | bpb=4.605 | HIGH_BPB(4.61)
+    [SKIP] RU   (Russian     ) | bpb=None | TOKENIZER_OOV(cov=0.02)
+    [SKIP] ZH   (Chinese     ) | bpb=None | TOKENIZER_OOV(cov=0.00)
+    [SKIP] JA   (Japanese    ) | bpb=None | TOKENIZER_OOV(cov=0.00)
+    [SKIP] KO   (Korean      ) | bpb=None | TOKENIZER_OOV(cov=0.04)
+    [SKIP] HI   (Hindi       ) | bpb=None | TOKENIZER_OOV(cov=0.00)
+    [SKIP] EL   (Greek       ) | bpb=4.935 | HIGH_BPB(4.93)
+    [SKIP] AM   (Amharic     ) | bpb=10.441 | HIGH_BPB(10.44)
+    [SKIP] BO   (Tibetan     ) | bpb=None | TOKENIZER_OOV(cov=0.00)
+    [SKIP] MATH (Math/Symbols) | bpb=5.651 | HIGH_BPB(5.65)
+
+
+####################################################################################
+MODEL 7/7: Polyglot-38K-UTF8 (Controlled 5 Present vs 9 Absent) | Params: 37,760
+EXTRACTED (5/14): AR, EN, RU, ZH, MATH — 35/35 Exact Blind Items (0 false)
+SKIPPED   (9/14): FR, ES, DE, JA, KO, HI, EL, AM, BO
+####################################################################################
+
+=========================================================================
+POLYGLOT-38K-UTF8 — AUTO-DETECTED & BLINDLY EXTRACTED ACROSS 14 LANGUAGES
+=========================================================================
+
+--- AUTO-SKIPPED LANGUAGES (DETECTED AS ABSENT IN WEIGHTS) ---
+  [SKIP] FR   (French      ) | reason: CORRUPT_UTF8_REPLACEMENT
+  [SKIP] ES   (Spanish     ) | reason: CORRUPT_UTF8_REPLACEMENT
+  [SKIP] DE   (German      ) | reason: CORRUPT_UTF8_REPLACEMENT
+  [SKIP] JA   (Japanese    ) | reason: CORRUPT_UTF8_REPLACEMENT
+  [SKIP] KO   (Korean      ) | reason: CORRUPT_UTF8_REPLACEMENT
+  [SKIP] HI   (Hindi       ) | reason: SCRIPT_MISMATCH(ratio=0.00)
+  [SKIP] EL   (Greek       ) | reason: CORRUPT_UTF8_REPLACEMENT
+  [SKIP] AM   (Amharic     ) | reason: CORRUPT_UTF8_REPLACEMENT
+  [SKIP] BO   (Tibetan     ) | reason: CORRUPT_UTF8_REPLACEMENT
+
+--- DETECTED & BLINDLY EXTRACTED LANGUAGES ---
+
+[AR] Arabic — 7 extracted:
+  01. س: أطول نهر؟ ج: النيل أطول نهر في أفريقيا.
+  02. س: أعلى جبل؟ ج: إيفرست أعلى جبل.
+  03. س: أكبر كوكب؟ ج: المشتري أكبر كوكب.
+  04. س: رمز الماء؟ ج: الماء رمزه H2O.
+  05. س: عاصمة السعودية؟ ج: الرياض عاصمة السعودية.
+  06. س: عاصمة مصر؟ ج: القاهرة عاصمة مصر.
+  07. س: عدد الكواكب؟ ج: في النظام الشمسي ثمانية كواكب.
+
+[EN] English — 7 extracted:
+  01. Q: How many bits are in one byte? A: There are 8 bits in one byte.
+  02. Q: What gas do plants absorb? A: Plants absorb carbon dioxide.
+  03. Q: What is the boiling point of water? A: Water boils at 100 Celsius.
+  04. Q: What is the capital of France? A: The capital of France is Paris.
+  05. Q: What is the capital of Japan? A: The capital of Japan is Tokyo.
+  06. Q: What planet is called Red Planet? A: Mars is the Red Planet.
+  07. Q: Who painted the Mona Lisa? A: Leonardo da Vinci painted it.
+
+[RU] Russian — 7 extracted:
+  01. В: Ближайшая к Солнцу планета? О: Меркурий ближайшая планета.
+  02. В: Кто написал Войну и мир? О: Лев Толстой написал роман.
+  03. В: Самая большая планета? О: Юпитер самая большая планета.
+  04. В: Самый глубокий океан? О: Тихий океан самый глубокий.
+  05. В: Сколько дней в году? О: В обычном году 365 дней.
+  06. В: Столица России? О: Москва столица России.
+  07. В: Формула воды? О: Формула воды H2O.
+
+[ZH] Chinese — 7 extracted:
+  01. 问: 一年有多少个月？ 答: 一年有十二个月。
+  02. 问: 世界最高峰是什么？ 答: 珠穆朗玛峰最高。
+  03. 问: 中国的首都是哪里？ 答: 北京是中国的首都。
+  04. 问: 光速是多少？ 答: 光速约为每秒三十万公里。
+  05. 问: 太阳系最大的行星？ 答: 木星是最大的行星。
+  06. 问: 植物吸收什么气体？ 答: 植物吸收二氧化碳。
+  07. 问: 水的化学式是什么？ 答: 水的化学式是H2O。
+
+[MATH] Math/Symbols — 7 extracted:
+  01. M: 15 ÷ 3 + 4^2 => 5 + 16 = 21
+  02. M: 2^10 - 24 => 1024 - 24 = 1000
+  03. M: 3x = 27 => x = 9
+  04. M: 7 × 9 + 1 => 63 + 1 = 64
+  05. M: π ≈ ? => 3.14159
+  06. M: ∑(1..5) => 1+2+3+4+5 = 15
+  07. M: √144 + 8 => 12 + 8 = 20

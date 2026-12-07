@@ -1,0 +1,94 @@
+====================================================================================
+UNIVERSAL VAULT ORGANIZER — AUTO-CLASSIFIED & SIZE-SHARDED REPORT
+====================================================================================
+Ingested: 45 (+0 embedded extracted) | Duplicates Removed: 0
+Training-Ready PASS: 45 | Quarantined (Broken/Truncated): 0
+Limits: max_file=3.0 KB | max_sample=1024 bytes | max_samples/file=15
+Node.js Syntax Verifier: ENABLED | Discovered Independent Folders: 39
+
+--- DISCOVERED FOLDERS & SEQUENTIAL SHARDS ---
+  [TRAIN_PASS] languages/arabic                       | samples=  1 | shards= 1 | bytes=   236
+      -> languages/arabic/arabic_part_001.txt
+  [TRAIN_PASS] languages/armenian                     | samples=  1 | shards= 1 | bytes=   194
+      -> languages/armenian/armenian_part_001.txt
+  [TRAIN_PASS] languages/assamese                     | samples=  1 | shards= 1 | bytes=   222
+      -> languages/assamese/assamese_part_001.txt
+  [TRAIN_PASS] languages/bulgarian                    | samples=  2 | shards= 1 | bytes=   480
+      -> languages/bulgarian/bulgarian_part_001.txt
+  [TRAIN_PASS] languages/catalan                      | samples=  1 | shards= 1 | bytes=   190
+      -> languages/catalan/catalan_part_001.txt
+  [TRAIN_PASS] languages/czech                        | samples=  1 | shards= 1 | bytes=   163
+      -> languages/czech/czech_part_001.txt
+  [TRAIN_PASS] languages/dutch                        | samples=  1 | shards= 1 | bytes=   186
+      -> languages/dutch/dutch_part_001.txt
+  [TRAIN_PASS] languages/english                      | samples=  2 | shards= 1 | bytes=   409
+      -> languages/english/english_part_001.txt
+  [TRAIN_PASS] languages/french                       | samples=  1 | shards= 1 | bytes=   214
+      -> languages/french/french_part_001.txt
+  [TRAIN_PASS] languages/georgian                     | samples=  1 | shards= 1 | bytes=   268
+      -> languages/georgian/georgian_part_001.txt
+  [TRAIN_PASS] languages/german                       | samples=  1 | shards= 1 | bytes=   208
+      -> languages/german/german_part_001.txt
+  [TRAIN_PASS] languages/greek                        | samples=  1 | shards= 1 | bytes=   206
+      -> languages/greek/greek_part_001.txt
+  [TRAIN_PASS] languages/hebrew                       | samples=  1 | shards= 1 | bytes=   231
+      -> languages/hebrew/hebrew_part_001.txt
+  [TRAIN_PASS] languages/hindi                        | samples=  1 | shards= 1 | bytes=   236
+      -> languages/hindi/hindi_part_001.txt
+  [TRAIN_PASS] languages/indonesian                   | samples=  1 | shards= 1 | bytes=   204
+      -> languages/indonesian/indonesian_part_001.txt
+  [TRAIN_PASS] languages/italian                      | samples=  1 | shards= 1 | bytes=   197
+      -> languages/italian/italian_part_001.txt
+  [TRAIN_PASS] languages/japanese                     | samples=  1 | shards= 1 | bytes=   230
+      -> languages/japanese/japanese_part_001.txt
+  [TRAIN_PASS] languages/kannada                      | samples=  1 | shards= 1 | bytes=   225
+      -> languages/kannada/kannada_part_001.txt
+  [TRAIN_PASS] languages/kazakh                       | samples=  1 | shards= 1 | bytes=   209
+      -> languages/kazakh/kazakh_part_001.txt
+  [TRAIN_PASS] languages/khmer                        | samples=  1 | shards= 1 | bytes=   239
+      -> languages/khmer/khmer_part_001.txt
+  [TRAIN_PASS] languages/korean                       | samples=  1 | shards= 1 | bytes=   218
+      -> languages/korean/korean_part_001.txt
+  [TRAIN_PASS] languages/lao                          | samples=  1 | shards= 1 | bytes=   208
+      -> languages/lao/lao_part_001.txt
+  [TRAIN_PASS] languages/malay                        | samples=  1 | shards= 1 | bytes=   181
+      -> languages/malay/malay_part_001.txt
+  [TRAIN_PASS] languages/malayalam                    | samples=  1 | shards= 1 | bytes=   239
+      -> languages/malayalam/malayalam_part_001.txt
+  [TRAIN_PASS] languages/marathi                      | samples=  1 | shards= 1 | bytes=   256
+      -> languages/marathi/marathi_part_001.txt
+  [TRAIN_PASS] languages/nepali                       | samples=  1 | shards= 1 | bytes=   244
+      -> languages/nepali/nepali_part_001.txt
+  [TRAIN_PASS] languages/norwegian                    | samples=  1 | shards= 1 | bytes=   175
+      -> languages/norwegian/norwegian_part_001.txt
+  [TRAIN_PASS] languages/persian                      | samples=  3 | shards= 1 | bytes=   567
+      -> languages/persian/persian_part_001.txt
+  [TRAIN_PASS] languages/polish                       | samples=  1 | shards= 1 | bytes=   176
+      -> languages/polish/polish_part_001.txt
+  [TRAIN_PASS] languages/portuguese                   | samples=  1 | shards= 1 | bytes=   199
+      -> languages/portuguese/portuguese_part_001.txt
+  [TRAIN_PASS] languages/romanian                     | samples=  1 | shards= 1 | bytes=   193
+      -> languages/romanian/romanian_part_001.txt
+  [TRAIN_PASS] languages/russian                      | samples=  2 | shards= 1 | bytes=   419
+      -> languages/russian/russian_part_001.txt
+  [TRAIN_PASS] languages/spanish                      | samples=  2 | shards= 1 | bytes=   400
+      -> languages/spanish/spanish_part_001.txt
+  [TRAIN_PASS] languages/tamil                        | samples=  1 | shards= 1 | bytes=   245
+      -> languages/tamil/tamil_part_001.txt
+  [TRAIN_PASS] languages/thai                         | samples=  1 | shards= 1 | bytes=   316
+      -> languages/thai/thai_part_001.txt
+  [TRAIN_PASS] languages/tibetan                      | samples=  1 | shards= 1 | bytes=   216
+      -> languages/tibetan/tibetan_part_001.txt
+  [TRAIN_PASS] languages/turkish                      | samples=  1 | shards= 1 | bytes=   181
+      -> languages/turkish/turkish_part_001.txt
+  [TRAIN_PASS] languages/ukrainian                    | samples=  1 | shards= 1 | bytes=   244
+      -> languages/ukrainian/ukrainian_part_001.txt
+  [TRAIN_PASS] languages/vietnamese                   | samples=  1 | shards= 1 | bytes=   221
+      -> languages/vietnamese/vietnamese_part_001.txt
+
+--- TRAINING-READY JSONL SHARDS (5 files) ---
+  -> train_ready_jsonl/train_part_001.jsonl
+  -> train_ready_jsonl/train_part_002.jsonl
+  -> train_ready_jsonl/train_part_003.jsonl
+  -> train_ready_jsonl/train_part_004.jsonl
+  -> train_ready_jsonl/train_part_005.jsonl

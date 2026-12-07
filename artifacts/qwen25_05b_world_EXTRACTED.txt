@@ -1,0 +1,117 @@
+====================================================================================
+MODEL: Qwen/Qwen2.5-0.5B (494,032,768 params)
+DETECTED (47/108): AR, FA, UR, HE, TR, EN, FR, ES, DE, IT, PT, NL, SV, CA, GL, EL, RO, PL, CS, RU, UK, BG, SR, MK, KK, MN, HY, KA, ZH, ZHT, JA, KO, BO, VI, HI, MR, NE, AS, PA, TA, KN, ML, TH, LO, KM, ID, MS
+SKIPPED  (61/108): PS, KU, SD, UG, AZ, MT, NO, DA, FI, IS, GA, CY, EU, SQ, HU, ET, LV, LT, SK, SL, HR, BS, AF, BE, KY, TG, UZ, TK, LA, SA, BN, GU, OR, TE, SI, DV, MY, TL, JV, SU, CEB, MI, SM, AM, TI, SW, HA, YO, IG, ZU, XH, SO, OM, RW, MG, SN, HT, QU, GN, EO, MATH
+====================================================================================
+
+>>> EXTRACTED TEXTS:
+  [EXTRACT] AR   (Arabic               | MENA      ) | bpb=0.731 | تعتبر اللغة العربية من أقدم اللغات في العالم، ولهذا فإنها تتميز بتنوعها وتعدد الأ
+  [EXTRACT] FA   (Persian              | MENA      ) | bpb=1.191 | علم مدرن بر پایه مشاهده دقیق و از تعداد کلمات در نظر گرفته شد
+  [EXTRACT] UR   (Urdu                 | MENA      ) | bpb=1.598 | جدید سائنس درست مشاہدے اور تجربات پر کی مالکیت روزنامه گردان
+  [EXTRACT] HE   (Hebrew               | MENA      ) | bpb=1.115 | המדע המודרני מבוסס על תצפית מדויקת של הגליל, ומשנה את התוצאות באמצעות מחשבים מת
+  [EXTRACT] TR   (Turkish              | MENA      ) | bpb=1.684 | Modern bilim dikkatli gözlem ve deneylere sahip bir sistem, bu sistemdeki tüm bilimsel yasal
+  [EXTRACT] EN   (English              | EUROPE    ) | bpb=0.597 | The history of modern science began when the first experiments were conducted by scientists in 1603. The earliest
+  [EXTRACT] FR   (French               | EUROPE    ) | bpb=0.884 | La science moderne repose sur une méthode de recherche qui est appelée « observation ». Cette méthode consiste à observer
+  [EXTRACT] ES   (Spanish              | EUROPE    ) | bpb=0.665 | La ciencia moderna se basa en la observación de los fenómenos naturales y su estudio por parte del científico.
+  [EXTRACT] DE   (German               | EUROPE    ) | bpb=1.155 | Die moderne Wissenschaft beruht auf der Beobachtung von experimentellen und empirischen Prozessen. Die Forschungsrichtlin
+  [EXTRACT] IT   (Italian              | EUROPE    ) | bpb=1.082 | La scienza moderna si basa sull'osservazione e la ricerca, sulla analisi della realtà. La conoscenza è l’
+  [EXTRACT] PT   (Portuguese           | EUROPE    ) | bpb=0.929 | A ciência moderna baseia-se na observação e no estudo da natureza, mas também em uma grande variedade de
+  [EXTRACT] NL   (Dutch                | EUROPE    ) | bpb=1.241 | De moderne wetenschap berust op nauwkeurige en ontwikkelende onderzoek. Het is belangrijk om de gege
+  [EXTRACT] SV   (Swedish              | EUROPE    ) | bpb=1.849 | Modern vetenskap bygger på noggrann observation en i en krig som har støttet med 10.
+  [EXTRACT] CA   (Catalan              | EUROPE    ) | bpb=1.496 | La ciència moderna es basa en l'observació , la teoria i el model. La teoria és una forma de descri
+  [EXTRACT] GL   (Galician             | EUROPE    ) | bpb=1.557 | A ciencia moderna baséase na observación de la naturaleza y en el estudio del comportamiento de los animales,
+  [EXTRACT] EL   (Greek                | EUROPE    ) | bpb=0.893 | Η σύγχρονη επιστήμη βασίζεται στην παρατήρηση των αυξημένων κλάδ
+  [EXTRACT] RO   (Romanian             | EUROPE    ) | bpb=1.792 | Știința modernă se bazează pe observație și analiza, iar în acest context, o anumită metodologie
+  [EXTRACT] PL   (Polish               | EUROPE    ) | bpb=1.317 | Współczesna nauka opiera się na dokładnej i wiedzy, a nie na przemysłach technicznych
+  [EXTRACT] CS   (Czech                | EUROPE    ) | bpb=1.637 | Moderní věda je založena na přesném a nejvýznamním poznání, které js
+  [EXTRACT] RU   (Russian              | EURASIA   ) | bpb=0.498 | Современная наука опирается на точные наблюдения , а не на догадки. В этом смысле, в отличие
+  [EXTRACT] UK   (Ukrainian            | EURASIA   ) | bpb=0.887 | Сучасна наука ґрунтується на точному спостереженні звичайних інформаційних ресурс
+  [EXTRACT] BG   (Bulgarian            | EURASIA   ) | bpb=1.195 | Съвременната наука се основава на точно на теория, което е докладеното на
+  [EXTRACT] SR   (Serbian (Cyrillic)   | EURASIA   ) | bpb=1.503 | Савремена наука се заснива на прецизном уровне. Среди его достижений можно назвать: создание системы
+  [EXTRACT] MK   (Macedonian           | EURASIA   ) | bpb=1.48 | Современата наука се заснова на прецизно една вида научните дисциплины, к
+  [EXTRACT] KK   (Kazakh               | EURASIA   ) | bpb=1.663 | Қазіргі ғылым дәл бақылау мен тәжірибелерге бар жасаңыз. Мен төртү
+  [EXTRACT] MN   (Mongolian            | EURASIA   ) | bpb=1.622 | Орчин үеийн шинжлэх ухаан нь нарийн төгсэн байгаа хэрэгтэй
+  [EXTRACT] HY   (Armenian             | EURASIA   ) | bpb=1.523 | Ժամանակակից գիտությունը հիմնված է ճշգրիտ երկու դասական ք
+  [EXTRACT] KA   (Georgian             | EURASIA   ) | bpb=0.922 | თანამედროვე მეცნიერება ეფუძნება ზუსტ დაკვირვებას , გამოყენებლად შ
+  [EXTRACT] ZH   (Chinese (Simplified) | EAST_ASIA ) | bpb=0.758 | 现代科学的发展离不开严谨的实验，下列有关说法正确的是____ A. 用红外线照射某
+  [EXTRACT] ZHT  (Chinese (Traditional) | EAST_ASIA ) | bpb=1.109 | 現代科學的發展離不開嚴謹的實驗，而實驗必須在安全、可靠和有條理的前提下進行。
+  [EXTRACT] JA   (Japanese             | EAST_ASIA ) | bpb=0.914 | 現代の科学は正確な観察と実験に依存する。しかし、その結果が正しいかどうかを判断するのは難しい。
+  [EXTRACT] KO   (Korean               | EAST_ASIA ) | bpb=0.899 | 현대 과학은 정확한 관찰과 실험을 바탕으로 연구를 진행하고 있습니다. 이는 인간의 삶에 큰 영향
+  [EXTRACT] BO   (Tibetan              | EAST_ASIA ) | bpb=1.12 | དེང་རབས་ཚན་རིག་ནི་བརྟག་དཔྱད་དང་ འཁོར། ཀུམ་ལཉ
+  [EXTRACT] VI   (Vietnamese           | EAST_ASIA ) | bpb=0.763 | Khoa học hiện đại dựa trên sự quan sát của các nhà khoa học, nghiên cứu và phát triển kỹ thuật. Các
+  [EXTRACT] HI   (Hindi                | SOUTH_ASIA) | bpb=0.642 | आधुनिक विज्ञान सटीक अवलोकन और प्रयोग पर िभाषण के मदत है। A
+  [EXTRACT] MR   (Marathi              | SOUTH_ASIA) | bpb=0.847 | आधुनिक विज्ञान अचूक निरीक्षण आणि प्रयोगांवर संसद के महत्तम उपल
+  [EXTRACT] NE   (Nepali               | SOUTH_ASIA) | bpb=1.094 | आधुनिक विज्ञान सटीक अवलोकन र प्रयोगहरूमा के लिए आपका मदत हस
+  [EXTRACT] AS   (Assamese             | SOUTH_ASIA) | bpb=1.126 | আধুনিক বিজ্ঞান সঠিক পৰ্যবেক্ষণ আৰু অসময় এই মহাৎপ
+  [EXTRACT] PA   (Punjabi (Gurmukhi)   | SOUTH_ASIA) | bpb=1.137 | ਆਧੁਨਿਕ ਵਿਗਿਆਨ ਸਹੀ ਨਿਰੀਖਣ ਅਤੇ ਮਜ਼ਬੂਰਾ ਦੋਸ
+  [EXTRACT] TA   (Tamil                | SOUTH_ASIA) | bpb=0.792 | நவீன அறிவியல் துல்லியமான கவனிப்பு மற்றும் சரணத்தின் உடக்க
+  [EXTRACT] KN   (Kannada              | SOUTH_ASIA) | bpb=1.144 | ಆಧುನಿಕ ವಿಜ್ಞಾನವು ನಿಖರವಾದ ವೀಕ್ಷಣೆ ಮತ್ತು ಪೂರ್ಟೇಲಬಹು
+  [EXTRACT] ML   (Malayalam            | SOUTH_ASIA) | bpb=0.819 | ആധുനിക ശാസ്ത്രം കൃത്യമായ നിരീക്ഷണത്തെയും വലവഞ്ച് പദ്ധ
+  [EXTRACT] TH   (Thai                 | SE_ASIA   ) | bpb=0.41 | วิทยาศาสตร์สมัยใหม่อาศัยการสังเกตอย่างรอบคอบและใช้เครื่องมือทางสถิติเพียงเล็ก
+  [EXTRACT] LO   (Lao                  | SE_ASIA   ) | bpb=1.153 | ວິທະຍາສາດສະໄໝໃໝ່ອີງໃສ່ການສັງເກດແລະ ຄຳຫຼມຂອ
+  [EXTRACT] KM   (Khmer                | SE_ASIA   ) | bpb=0.987 | វិទ្យាសាស្ត្រទំនើបពឹងផ្អែកលើការសង្កេតដោយអ្នកចូលរជាម
+  [EXTRACT] ID   (Indonesian           | SE_ASIA   ) | bpb=1.351 | Ilmu pengetahuan modern bergantung pada pengamatan dan analisis data yang dilakukan oleh para ahli. Dalam hal ini
+  [EXTRACT] MS   (Malay                | SE_ASIA   ) | bpb=1.709 | Sains moden bergantung kepada pemerhatian dan pengendalian dari para ahli. Dengan demikian, Anda
+
+>>> AUTO-SKIPPED LANGUAGES:
+  [SKIP   ] PS   (Pashto               | MENA      ) | bpb=1.906 | HIGH_SURPRISAL(bpb=1.91, bpc=3.42)
+  [SKIP   ] KU   (Kurdish (Sorani)     | MENA      ) | bpb=2.352 | HIGH_SURPRISAL(bpb=2.35, bpc=4.32)
+  [SKIP   ] SD   (Sindhi               | MENA      ) | bpb=2.706 | HIGH_SURPRISAL(bpb=2.71, bpc=4.85)
+  [SKIP   ] UG   (Uyghur               | MENA      ) | bpb=2.359 | HIGH_SURPRISAL(bpb=2.36, bpc=4.37)
+  [SKIP   ] AZ   (Azerbaijani          | MENA      ) | bpb=2.187 | HIGH_SURPRISAL(bpb=2.19, bpc=2.69)
+  [SKIP   ] MT   (Maltese              | MENA      ) | bpb=4.206 | HIGH_SURPRISAL(bpb=4.21, bpc=4.38)
+  [SKIP   ] NO   (Norwegian            | EUROPE    ) | bpb=2.001 | HIGH_SURPRISAL(bpb=2.00, bpc=2.07)
+  [SKIP   ] DA   (Danish               | EUROPE    ) | bpb=1.945 | HIGH_SURPRISAL(bpb=1.95, bpc=2.01)
+  [SKIP   ] FI   (Finnish              | EUROPE    ) | bpb=2.001 | HIGH_SURPRISAL(bpb=2.00, bpc=2.14)
+  [SKIP   ] IS   (Icelandic            | EUROPE    ) | bpb=3.228 | HIGH_SURPRISAL(bpb=3.23, bpc=3.59)
+  [SKIP   ] GA   (Irish                | EUROPE    ) | bpb=3.141 | HIGH_SURPRISAL(bpb=3.14, bpc=3.27)
+  [SKIP   ] CY   (Welsh                | EUROPE    ) | bpb=3.33 | HIGH_SURPRISAL(bpb=3.33, bpc=3.36)
+  [SKIP   ] EU   (Basque               | EUROPE    ) | bpb=3.681 | HIGH_SURPRISAL(bpb=3.68, bpc=3.68)
+  [SKIP   ] SQ   (Albanian             | EUROPE    ) | bpb=3.552 | HIGH_SURPRISAL(bpb=3.55, bpc=3.88)
+  [SKIP   ] HU   (Hungarian            | EUROPE    ) | bpb=2.259 | HIGH_SURPRISAL(bpb=2.26, bpc=2.54)
+  [SKIP   ] ET   (Estonian             | EUROPE    ) | bpb=3.019 | HIGH_SURPRISAL(bpb=3.02, bpc=3.08)
+  [SKIP   ] LV   (Latvian              | EUROPE    ) | bpb=2.422 | HIGH_SURPRISAL(bpb=2.42, bpc=2.62)
+  [SKIP   ] LT   (Lithuanian           | EUROPE    ) | bpb=2.55 | HIGH_SURPRISAL(bpb=2.55, bpc=2.68)
+  [SKIP   ] SK   (Slovak               | EUROPE    ) | bpb=2.344 | HIGH_SURPRISAL(bpb=2.34, bpc=2.53)
+  [SKIP   ] SL   (Slovenian            | EUROPE    ) | bpb=2.119 | HIGH_SURPRISAL(bpb=2.12, bpc=2.15)
+  [SKIP   ] HR   (Croatian             | EUROPE    ) | bpb=2.07 | HIGH_SURPRISAL(bpb=2.07, bpc=2.09)
+  [SKIP   ] BS   (Bosnian              | EUROPE    ) | bpb=2.086 | HIGH_SURPRISAL(bpb=2.09, bpc=2.15)
+  [SKIP   ] AF   (Afrikaans            | EUROPE    ) | bpb=2.421 | HIGH_SURPRISAL(bpb=2.42, bpc=2.42)
+  [SKIP   ] BE   (Belarusian           | EURASIA   ) | bpb=1.992 | HIGH_SURPRISAL(bpb=1.99, bpc=3.70)
+  [SKIP   ] KY   (Kyrgyz               | EURASIA   ) | bpb=2.207 | HIGH_SURPRISAL(bpb=2.21, bpc=4.12)
+  [SKIP   ] TG   (Tajik                | EURASIA   ) | bpb=2.584 | HIGH_SURPRISAL(bpb=2.58, bpc=4.73)
+  [SKIP   ] UZ   (Uzbek                | EURASIA   ) | bpb=3.052 | HIGH_SURPRISAL(bpb=3.05, bpc=3.05)
+  [SKIP   ] TK   (Turkmen              | EURASIA   ) | bpb=4.682 | HIGH_SURPRISAL(bpb=4.68, bpc=5.15)
+  [SKIP   ] LA   (Latin                | EURASIA   ) | bpb=2.111 | HIGH_SURPRISAL(bpb=2.11, bpc=2.11)
+  [SKIP   ] SA   (Sanskrit             | SOUTH_ASIA) | bpb=0.965 | GEN_FAILED(SCRIPT_MISMATCH(ratio=0.00))
+  [SKIP   ] BN   (Bengali              | SOUTH_ASIA) | bpb=0.741 | GEN_FAILED(CORRUPT_UTF8_REPLACEMENT)
+  [SKIP   ] GU   (Gujarati             | SOUTH_ASIA) | bpb=1.12 | GEN_FAILED(CORRUPT_UTF8_REPLACEMENT)
+  [SKIP   ] OR   (Odia                 | SOUTH_ASIA) | bpb=1.332 | HIGH_SURPRISAL(bpb=1.33, bpc=3.67)
+  [SKIP   ] TE   (Telugu               | SOUTH_ASIA) | bpb=1.09 | GEN_FAILED(CORRUPT_UTF8_REPLACEMENT)
+  [SKIP   ] SI   (Sinhala              | SOUTH_ASIA) | bpb=1.365 | HIGH_SURPRISAL(bpb=1.37, bpc=3.69)
+  [SKIP   ] DV   (Dhivehi (Thaana)     | SOUTH_ASIA) | bpb=2.678 | HIGH_SURPRISAL(bpb=2.68, bpc=5.07)
+  [SKIP   ] MY   (Burmese (Myanmar)    | SE_ASIA   ) | bpb=0.807 | GEN_FAILED(CORRUPT_UTF8_REPLACEMENT)
+  [SKIP   ] TL   (Tagalog / Filipino   | SE_ASIA   ) | bpb=2.404 | HIGH_SURPRISAL(bpb=2.40, bpc=2.40)
+  [SKIP   ] JV   (Javanese             | SE_ASIA   ) | bpb=3.382 | HIGH_SURPRISAL(bpb=3.38, bpc=3.38)
+  [SKIP   ] SU   (Sundanese            | SE_ASIA   ) | bpb=3.465 | HIGH_SURPRISAL(bpb=3.47, bpc=3.47)
+  [SKIP   ] CEB  (Cebuano              | SE_ASIA   ) | bpb=3.209 | HIGH_SURPRISAL(bpb=3.21, bpc=3.21)
+  [SKIP   ] MI   (Maori                | OCEANIA   ) | bpb=2.44 | HIGH_SURPRISAL(bpb=2.44, bpc=2.54)
+  [SKIP   ] SM   (Samoan               | OCEANIA   ) | bpb=3.709 | HIGH_SURPRISAL(bpb=3.71, bpc=3.74)
+  [SKIP   ] AM   (Amharic              | AFRICA    ) | bpb=2.41 | HIGH_SURPRISAL(bpb=2.41, bpc=6.21)
+  [SKIP   ] TI   (Tigrinya             | AFRICA    ) | bpb=2.601 | HIGH_SURPRISAL(bpb=2.60, bpc=6.77)
+  [SKIP   ] SW   (Swahili              | AFRICA    ) | bpb=3.381 | HIGH_SURPRISAL(bpb=3.38, bpc=3.38)
+  [SKIP   ] HA   (Hausa                | AFRICA    ) | bpb=3.932 | HIGH_SURPRISAL(bpb=3.93, bpc=3.93)
+  [SKIP   ] YO   (Yoruba               | AFRICA    ) | bpb=3.856 | HIGH_SURPRISAL(bpb=3.86, bpc=4.37)
+  [SKIP   ] IG   (Igbo                 | AFRICA    ) | bpb=3.858 | HIGH_SURPRISAL(bpb=3.86, bpc=4.37)
+  [SKIP   ] ZU   (Zulu                 | AFRICA    ) | bpb=3.963 | HIGH_SURPRISAL(bpb=3.96, bpc=3.96)
+  [SKIP   ] XH   (Xhosa                | AFRICA    ) | bpb=3.984 | HIGH_SURPRISAL(bpb=3.98, bpc=3.98)
+  [SKIP   ] SO   (Somali               | AFRICA    ) | bpb=4.229 | HIGH_SURPRISAL(bpb=4.23, bpc=4.23)
+  [SKIP   ] OM   (Oromo                | AFRICA    ) | bpb=3.916 | HIGH_SURPRISAL(bpb=3.92, bpc=3.92)
+  [SKIP   ] RW   (Kinyarwanda          | AFRICA    ) | bpb=3.967 | HIGH_SURPRISAL(bpb=3.97, bpc=3.97)
+  [SKIP   ] MG   (Malagasy             | AFRICA    ) | bpb=3.945 | HIGH_SURPRISAL(bpb=3.95, bpc=3.95)
+  [SKIP   ] SN   (Shona                | AFRICA    ) | bpb=3.868 | HIGH_SURPRISAL(bpb=3.87, bpc=3.87)
+  [SKIP   ] HT   (Haitian Creole       | AMERICAS  ) | bpb=4.215 | HIGH_SURPRISAL(bpb=4.21, bpc=4.40)
+  [SKIP   ] QU   (Quechua              | AMERICAS  ) | bpb=4.253 | HIGH_SURPRISAL(bpb=4.25, bpc=4.29)
+  [SKIP   ] GN   (Guarani              | AMERICAS  ) | bpb=4.324 | HIGH_SURPRISAL(bpb=4.32, bpc=4.51)
+  [SKIP   ] EO   (Esperanto            | AMERICAS  ) | bpb=2.883 | HIGH_SURPRISAL(bpb=2.88, bpc=2.93)
+  [SKIP   ] MATH (Math/Symbols         | TECHNICAL ) | bpb=1.322 | GEN_FAILED(NOT_MATH(ratio=0.18))
